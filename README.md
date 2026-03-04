@@ -1,5 +1,5 @@
 # Hey, I am Ifechi!
-I am a fullstack web and mobile Developer
+I am a fullstack web and mobile developer
 <br />
 
 # 🛠
@@ -21,5 +21,5 @@ MongoDB, Atlas, Realm <br />
 [![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/iam_ifechi)
 
 # 📍
-📫 Get in touch ==> iamifechi@gmail.com
+📫 Get in touch ==> ifechi.dev@gmail.com
 ###
