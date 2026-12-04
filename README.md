@@ -21,5 +21,6 @@ MongoDB, Atlas, Realm <br />
 [![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/iam_ifechi)
 
 # 📍
-📫 Get in touch ==> ifechi.dev@gmail.com
+📫 Get in touch ==> hello@ifechi.dev
+🌍 Website ===> https://ifechi.dev
 ###
